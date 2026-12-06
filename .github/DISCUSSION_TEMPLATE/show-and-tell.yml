@@ -1,0 +1,12 @@
+title: "[Showcase]: "
+body:
+  - type: markdown
+    attributes:
+      value: Built a cool workflow, prompt tweak, or multilingual setup with OpenScribe? Show the community!
+  - type: textarea
+    id: showcase
+    attributes:
+      label: What did you build or customize?
+      description: Share screenshots, sample prompts, or setup tips.
+    validations:
+      required: true

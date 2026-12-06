@@ -1,0 +1,13 @@
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: Need help setting up BYOK keys, hotkeys, or building OpenScribe from source? Ask here!
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you need help with?
+      description: Include your Windows version, active AI provider, and what you already tried (never share API keys!).
+    validations:
+      required: true

@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="page-type" content="software" />
+  <meta name="site-kind" content="software" />
+  <title>OpenScribe — Your Voice. Your AI. Your Control.</title>
+  <meta
+    name="description"
+    content="Free, open-source, Bring-Your-Own-Key (BYOK) AI voice typing and meeting notetaker for Windows. Speak naturally in Bengali, Hindi, and English with code-switching preservation."
+  />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="OpenScribe Home">
+        <img src="assets/icon.png" alt="OpenScribe Logo" class="brand-logo" />
+        <span class="brand-name">OpenScribe</span>
+        <span class="brand-badge">MIT • BYOK</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#providers">Providers</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#contribute">Contribute</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://github.com/DibyenduCode/OpenScribe"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-ghost btn-sm"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.01-.02-1.99-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.02 11.02 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+          </svg>
+          <span>Star on GitHub</span>
+        </a>
+        <a
+          href="https://github.com/DibyenduCode/OpenScribe/releases/latest/download/OpenScribe-Setup-1.0.0.exe"
+          class="btn btn-primary btn-sm"
+        >
+          <span>Download .exe</span>
+        </a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#features">Features</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#providers">Providers</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#contribute">Contribute</a>
+      <a href="https://github.com/DibyenduCode/OpenScribe" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+      <a href="https://github.com/DibyenduCode/OpenScribe/releases/latest/download/OpenScribe-Setup-1.0.0.exe" class="mobile-cta">Download OpenScribe-Setup-1.0.0.exe</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section" data-enter>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            <span>Windows 10 / 11 (x64) • MIT Open Source</span>
+          </div>
+
+          <h1 class="hero-title">
+            Your Voice.<br />
+            Your AI.<br />
+            <span class="accent-text">Your Control.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Free, Bring-Your-Own-Key (BYOK) AI voice typing and meeting notetaker for Windows.
+            Speak naturally in <strong>Bengali (বাংলা)</strong>, <strong>Hindi (हिन्दी)</strong>, and <strong>English</strong>—including mixed code-switching—directly into any active app.
+          </p>
+
+          <div class="hero-ctas">
+            <a
+              href="https://github.com/DibyenduCode/OpenScribe/releases/latest/download/OpenScribe-Setup-1.0.0.exe"
+              class="btn btn-primary btn-lg"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Download Windows Installer (.exe)</span>
+            </a>
+
+            <a
+              href="https://github.com/DibyenduCode/OpenScribe"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary btn-lg"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Star on GitHub</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span><code>Right Ctrl</code> Push-to-Talk</span>
+            <span>•</span>
+            <span>Offline BYOK Mode Included</span>
+            <span>•</span>
+            <span>v1.0.0 Release</span>
+          </div>
+        </div>
+
+        <!-- Interactive Live Dictation & Code-Switching Preview Card -->
+        <div class="hero-visual">
+          <div class="studio-preview">
+            <div class="preview-topbar">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="preview-title">OpenScribe • Live Code-Switching Preview</span>
+              <span class="preview-badge">BYOK Direct</span>
+            </div>
+
+            <div class="lang-switcher" role="tablist" aria-label="Language Sample Switcher">
+              <button type="button" class="lang-btn active" data-sample="bengali">Bengali + English</button>
+              <button type="button" class="lang-btn" data-sample="hindi">Hindi + English</button>
+              <button type="button" class="lang-btn" data-sample="lists">Smart Points</button>
+            </div>
+
+            <div class="preview-output" id="sampleOutput">
+              <div class="sample-meta">
+                <span class="chip" id="sampleProvider">GEMINI 2.5 FLASH</span>
+                <span class="sample-hotkey">Held: <kbd>Right Ctrl</kbd></span>
+              </div>
+              <p class="sample-text" id="sampleText">
+                এই build টা test করে GitHub Release এ upload করো, তারপর README update করে দাও।
+              </p>
+            </div>
+
+            <!-- Genuine Floating HUD Capsule Representation -->
+            <div class="hud-capsule">
+              <span class="hud-dot"></span>
+              <div class="waveform" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <span class="hud-label">Listening... Release <kbd>Right Ctrl</kbd> to paste</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots Section (Genuine Repository Captures) -->
+    <section id="screenshots" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Inside OpenScribe</span>
+          <h2>Genuine Windows Desktop Studio</h2>
+          <p>Built on Electron 33, React 19, and TypeScript. Switch views below to inspect the real UI.</p>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="Application Screenshot Views">
+          <button type="button" class="shot-tab active" data-shot="dictations">Dictation Studio</button>
+          <button type="button" class="shot-tab" data-shot="notetaker">Meeting Notetaker</button>
+          <button type="button" class="shot-tab" data-shot="style">Style Studio</button>
+          <button type="button" class="shot-tab" data-shot="providers">AI Providers (BYOK)</button>
+        </div>
+
+        <div class="shot-frame" data-reveal>
+          <img
+            id="activeShotImg"
+            src="assets/screenshots/dashboard-dictations.png"
+            alt="OpenScribe Dictation Studio UI showing multilingual voice transcriptions"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Core Capabilities</span>
+          <h2>Designed for Real Multilingual Workflows</h2>
+          <p>Every feature verified directly in the OpenScribe codebase—no bloat, no lock-in.</p>
+        </div>
+
+        <div class="card-grid cols-3">
+          <article class="feature-card" data-reveal>
+            <div class="card-icon">⌨️</div>
+            <h3>System-Wide Push-to-Talk</h3>
+            <p>
+              Hold <code>Right Ctrl</code> (or <code>Left Ctrl</code>, <code>Caps Lock</code>, <code>F8</code>) in any app.
+              Collision protection automatically cancels recording if you tap <code>Ctrl+C</code> or <code>Ctrl+V</code>.
+            </p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="card-icon">🌐</div>
+            <h3>Code-Switching Preservation</h3>
+            <p>
+              Mix Bengali, Hindi, and English technical terms in the same sentence without forced translation.
+              Supports <code>auto</code>, <code>বাংলা</code>, <code>EN</code>, and <code>हिन्दी</code> script modes.
+            </p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="card-icon">📝</div>
+            <h3>Smart Lists & Auto-Cleanup</h3>
+            <p>
+              Automatically structures numbered steps (<code>Point 1</code>, <code>১ নম্বর</code>) and bullet lists onto clean lines, removes hesitation fillers, and deduplicates stutters.
+            </p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="card-icon">✨</div>
+            <h3>App-Aware Style Studio</h3>
+            <p>
+              Detects your active Windows window (`WhatsApp`, `Slack`, `Outlook`, `VS Code`) via Win32 API and applies matching <em>Formal</em>, <em>Casual</em>, or <em>Bulleted</em> presets.
+            </p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="card-icon">🎙️</div>
+            <h3>AI Meeting Notetaker</h3>
+            <p>
+              Detects Google Meet, Zoom, and Teams calls. Captures dual-audio (mic + loopback), streams live speaker dialogue, and outputs structured summaries with Markdown export.
+            </p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="card-icon">🔊</div>
+            <h3>60fps HUD & Tactile Chimes</h3>
+            <p>
+              A minimal bottom pill stays out of your way until hover or recording, animating live microphone frequencies alongside crisp Web Audio start and stop chimes.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supported AI Providers -->
+    <section id="providers" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">BYOK Engine Choice</span>
+          <h2>Connect Your Preferred Speech AI</h2>
+          <p>Paste your own API key and switch models anytime from the top bar.</p>
+        </div>
+
+        <div class="card-grid cols-4">
+          <div class="provider-card" data-reveal>
+            <span class="provider-tag tag-recommended">Recommended BYOK</span>
+            <h3>Google Gemini</h3>
+            <p class="provider-model"><code>gemini-2.5-flash</code></p>
+            <p>Multimodal audio understanding with strong Bengali/Hindi code-switching and Meeting Notetaker support.</p>
+            <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener noreferrer" class="provider-link">Get Free Key &rarr;</a>
+          </div>
+
+          <div class="provider-card" data-reveal>
+            <span class="provider-tag">Low Latency</span>
+            <h3>Groq Cloud</h3>
+            <p class="provider-model"><code>whisper-large-v3-turbo</code></p>
+            <p>High-speed Whisper inference on Groq hardware for rapid everyday dictation.</p>
+            <a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer" class="provider-link">Get Free Key &rarr;</a>
+          </div>
+
+          <div class="provider-card" data-reveal>
+            <span class="provider-tag">Best for Indic</span>
+            <h3>Sarvam AI</h3>
+            <p class="provider-model"><code>saaras:v3</code></p>
+            <p>Purpose-built speech model tuned for Indian languages (`bn-IN`, `hi-IN`, `en-IN`).</p>
+            <a href="https://dashboard.sarvam.ai/" target="_blank" rel="noopener noreferrer" class="provider-link">Get Key &rarr;</a>
+          </div>
+
+          <div class="provider-card" data-reveal>
+            <span class="provider-tag">Standard Whisper</span>
+            <h3>OpenAI</h3>
+            <p class="provider-model"><code>whisper-1</code></p>
+            <p>Industry-standard OpenAI speech transcription routed directly from your machine.</p>
+            <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener noreferrer" class="provider-link">Get Key &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">3-Step Workflow</span>
+          <h2>From Voice to Cursor in Seconds</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card" data-reveal>
+            <span class="step-num">01</span>
+            <h3>Install & Choose Offline BYOK</h3>
+            <p>
+              Run <code>OpenScribe-Setup-1.0.0.exe</code> and click <strong>Continue Offline (100% Free Local BYOK)</strong>. Paste your own API key from Gemini, Groq, Sarvam, or OpenAI.
+            </p>
+          </div>
+
+          <div class="step-card" data-reveal>
+            <span class="step-num">02</span>
+            <h3>Hold Right Ctrl Anywhere</h3>
+            <p>
+              Place your cursor inside VS Code, Chrome, WhatsApp, or Word. Hold <code>Right Ctrl</code>, speak naturally, and watch the non-activating bottom HUD listen.
+            </p>
+          </div>
+
+          <div class="step-card" data-reveal>
+            <span class="step-num">03</span>
+            <h3>Release to Auto-Format & Paste</h3>
+            <p>
+              Your WAV buffer goes directly to your selected provider over HTTPS, runs smart list and style rules, and injects cleanly at your cursor via Win32 clipboard events.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy & Architecture Transparency -->
+    <section id="privacy" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Honest Privacy Architecture</span>
+          <h2>Clear Data Boundaries. No Middleman Lock-In.</h2>
+          <p>We state plainly what stays on your PC and what is transmitted to third-party AI APIs.</p>
+        </div>
+
+        <div class="privacy-grid">
+          <div class="privacy-card local" data-reveal>
+            <h3>Stays Strictly Local on Your PC</h3>
+            <ul>
+              <li><strong>Your BYOK API Keys:</strong> Stored locally in <code>%APPDATA%\OpenScribe\config.json</code> and never uploaded in Offline BYOK mode.</li>
+              <li><strong>Audio Buffers:</strong> Recorded in memory as WAV payloads for transcription—not permanently saved as audio files on disk.</li>
+              <li><strong>Zero Bundled Analytics:</strong> No third-party telemetry, ad SDKs, or behavioral trackers inside the Electron client.</li>
+              <li><strong>Sandboxed Windows:</strong> <code>contextIsolation: true</code> and <code>nodeIntegration: false</code> enforced across all renderers.</li>
+            </ul>
+          </div>
+
+          <div class="privacy-card remote" data-reveal>
+            <h3>Sent Directly Over HTTPS to Your Chosen AI</h3>
+            <ul>
+              <li><strong>Audio Payload + Prompt:</strong> Sent directly from your PC to the AI endpoint you choose (Gemini, Groq, Sarvam, or OpenAI).</li>
+              <li><strong>Provider Terms Apply:</strong> Each speech AI provider processes audio under its own API privacy policy.</li>
+              <li><strong>Optional Server Sync:</strong> Only activated if you explicitly sign in to a self-hosted or team OpenScribe server instead of Offline BYOK mode.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Installation & Contribution CTA -->
+    <section id="contribute" class="section">
+      <div class="container">
+        <div class="cta-banner" data-reveal>
+          <div class="cta-copy">
+            <span class="section-kicker">Open Source Community</span>
+            <h2>Ready to Speak Without Subscriptions?</h2>
+            <p>
+              Download the Windows installer or fork the repository to add new local Whisper runtimes, language presets, and provider adapters.
+            </p>
+            <div class="code-snippet">
+              <code>git clone https://github.com/DibyenduCode/OpenScribe.git && cd OpenScribe && npm install && npm run dev</code>
+            </div>
+          </div>
+
+          <div class="cta-buttons">
+            <a
+              href="https://github.com/DibyenduCode/OpenScribe/releases/latest/download/OpenScribe-Setup-1.0.0.exe"
+              class="btn btn-primary btn-lg"
+            >
+              Download v1.0.0 (.exe)
+            </a>
+            <a
+              href="https://github.com/DibyenduCode/OpenScribe/blob/main/CONTRIBUTING.md"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary btn-lg"
+            >
+              Read Contributing Guide
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/icon.png" alt="OpenScribe" class="footer-logo" />
+        <span><strong>OpenScribe</strong> • MIT License • Free Forever</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/DibyenduCode/OpenScribe" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/DibyenduCode/OpenScribe/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://github.com/DibyenduCode/OpenScribe/blob/main/ROADMAP.md" target="_blank" rel="noopener noreferrer">Roadmap</a>
+        <a href="https://github.com/DibyenduCode/OpenScribe/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">Security</a>
+        <a href="https://github.com/DibyenduCode/OpenScribe/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contributing</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

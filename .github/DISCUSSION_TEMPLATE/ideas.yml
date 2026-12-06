@@ -1,0 +1,18 @@
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Share an idea for improving OpenScribe—whether it is language support, provider plugins, or local AI runtimes.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Idea Summary
+      description: Explain your idea and why it helps OpenScribe users.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Use Cases / Examples
+      description: Provide real examples (especially for multilingual dictation or workflows).

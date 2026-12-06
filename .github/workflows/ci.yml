@@ -1,0 +1,61 @@
+name: Build & Release Validation CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-typecheck:
+    name: TypeScript & Vite Build (Windows)
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript typecheck
+        run: npx tsc --noEmit
+
+      - name: Build Electron & React bundles
+        run: npm run build
+
+      - name: Validate unpacked Windows bundle (dry build, no release publish)
+        run: npx electron-builder --dir
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: "false"
+
+      - name: Verify bundle artifacts exist
+        shell: pwsh
+        run: |
+          if (!(Test-Path "dist/index.html")) { throw "Missing dist/index.html" }
+          if (!(Test-Path "dist/overlay.html")) { throw "Missing dist/overlay.html" }
+          if (!(Test-Path "dist/prompt.html")) { throw "Missing dist/prompt.html" }
+          if (!(Test-Path "dist-electron/index.js")) { throw "Missing dist-electron/index.js" }
+          if (!(Test-Path "release/win-unpacked/OpenScribe.exe")) { throw "Missing release/win-unpacked/OpenScribe.exe" }
+          Write-Host "All OpenScribe build and Windows package artifacts verified."
+
+  validate-docs-and-site:
+    name: Validate Docs & Static Landing Page
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check required community files exist
+        run: |
+          for f in README.md LICENSE CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md CHANGELOG.md ROADMAP.md website/index.html; do
+            test -f "$f" || { echo "Missing required file: $f"; exit 1; }
+          done
+          echo "All community documentation and website entry files verified."

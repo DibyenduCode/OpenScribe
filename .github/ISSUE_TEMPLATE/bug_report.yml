@@ -1,0 +1,63 @@
+name: Bug Report
+description: Report a crash, dictation error, hotkey collision, or UI issue in OpenScribe
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! Please check existing issues before opening a new one.
+        **Important:** Never paste your API keys (`AIza...`, `gsk_...`, `sk-...`) or `auth_token` here!
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+      placeholder: When I hold Right Ctrl in VS Code and release, nothing is pasted...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Exact steps to trigger the issue.
+      placeholder: |
+        1. Open OpenScribe v1.0.0
+        2. Select Gemini / Groq / Sarvam / OpenAI
+        3. Hold Right Ctrl and speak in Bengali/English
+        4. Release key
+    validations:
+      required: true
+
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Active AI Provider
+      options:
+        - Google Gemini
+        - Groq Whisper Turbo
+        - Sarvam AI
+        - OpenAI Whisper
+        - OpenScribe Cloud (Self-hosted)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os_version
+    attributes:
+      label: Windows Version
+      options:
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+        - Running from Source (npm run dev)
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs / Error Messages (Redact Any Keys)
+      description: Paste console logs or HUD error messages if available.
+      render: shell
