@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FBF9F5;
+    color: #1A1D20;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+}
+
+/* Warm Ivory Canvas & Cards */
+.bg-canvas {
+  background-color: #FBF9F5;
+}
+
+.bg-sidebar {
+  background-color: #F7F5F0;
+}
+
+.border-warm {
+  border-color: #EAE7E1;
+}
+
+.card-warm {
+  background-color: #FFFFFF;
+  border: 1px solid #EAE7E1;
+}
+
+.btn-warm {
+  background-color: #E59837;
+  color: #FFFFFF;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-warm:hover {
+  background-color: #D98B2C;
+  transform: translateY(-0.5px);
+}
+.btn-warm:active {
+  transform: translateY(0.5px);
+}
+
+/* AI Agent Rotating Aura Animations for Circular HUD */
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinFast {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulseRipple {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.3;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 6s linear infinite;
+}
+
+.animate-spin-fast {
+  animation: spinFast 1.8s linear infinite;
+}
+
+.animate-pulse-ripple {
+  animation: pulseRipple 2.2s ease-in-out infinite;
+}
+
+/* Smooth Animations for Floating HUD & Dock Hover */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes dockEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(7px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes dockExit {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(5px) scale(0.96);
+  }
+}
+
+@keyframes tooltipEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(4px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes restingEnter {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-dock-enter {
+  animation: dockEnter 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-dock-exit {
+  animation: dockExit 150ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+
+.animate-tooltip-enter {
+  animation: tooltipEnter 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-resting-enter {
+  animation: restingEnter 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Smooth Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(180, 175, 165, 0.4);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(140, 135, 125, 0.6);
+}

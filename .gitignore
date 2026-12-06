@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build & Installer Artifacts
+dist/
+dist-electron/
+dist_installer/
+release/
+*.exe
+
+# Local tooling & temporary captures
+.taste-skill/
+extracted_*.png
+screenshot_*.png
+
+# Environment & Logs
+.env
+.env.*
+*.log
+npm-debug.log*
