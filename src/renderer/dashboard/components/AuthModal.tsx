@@ -5,13 +5,14 @@ import logoImg from '../../../../assets/icon.png';
 
 interface AuthModalProps {
   onSuccess: (token: string, user: UserProfile) => void;
+  onUseOffline?: () => void;
 }
 
 type AuthView = 'signup' | 'otp' | 'signin' | 'forgot' | 'reset';
 
 const API_BASE = 'http://localhost/openscribe/api';
 
-export const AuthModal: React.FC<AuthModalProps> = ({ onSuccess }) => {
+export const AuthModal: React.FC<AuthModalProps> = ({ onSuccess, onUseOffline }) => {
   const [view, setView] = useState<AuthView>('signup');
   const [loading, setLoading] = useState<boolean>(false);
   const [error, setError] = useState<string | null>(null);
@@ -690,6 +691,23 @@ export const AuthModal: React.FC<AuthModalProps> = ({ onSuccess }) => {
               </button>
             </div>
           </form>
+        )}
+
+        {/* Standalone Offline BYOK Fallback for Desktop .exe Users */}
+        {onUseOffline && (view === 'signup' || view === 'signin') && (
+          <div className="mt-5 pt-4 border-t border-slate-800/90 text-center space-y-2">
+            <button
+              type="button"
+              onClick={onUseOffline}
+              className="w-full py-2.5 px-4 rounded-xl bg-slate-800/70 hover:bg-slate-800 border border-slate-700/80 text-slate-200 hover:text-white text-xs font-semibold transition-all cursor-pointer flex items-center justify-center gap-2"
+            >
+              <ShieldCheck className="w-4 h-4 text-teal-400 shrink-0" />
+              <span>Continue Offline (100% Free Local BYOK)</span>
+            </button>
+            <p className="text-[10px] text-slate-500 leading-relaxed">
+              Use your own Google Gemini, Groq, Sarvam, or OpenAI key directly on your PC with zero server login.
+            </p>
+          </div>
         )}
 
       </div>

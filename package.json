@@ -47,6 +47,7 @@
   "build": {
     "appId": "com.openscribe.app",
     "productName": "OpenScribe",
+    "npmRebuild": false,
     "directories": {
       "output": "release"
     },
@@ -61,7 +62,8 @@
       "target": [
         "nsis"
       ],
-      "icon": "assets/icon.ico"
+      "icon": "assets/icon.ico",
+      "signAndEditExecutable": false
     },
     "nsis": {
       "oneClick": false,

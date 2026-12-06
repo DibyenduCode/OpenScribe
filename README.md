@@ -8,6 +8,21 @@
 
 ---
 
+## ⬇️ Download for Windows (.exe)
+
+Download and install the standalone Windows x64 setup directly from GitHub Releases:
+
+- **Latest Installer:** [**Download OpenScribe-Setup-1.0.0.exe**](https://github.com/DibyenduCode/OpenScribe/releases/latest/download/OpenScribe-Setup-1.0.0.exe)
+- **All Releases:** [GitHub Releases](https://github.com/DibyenduCode/OpenScribe/releases)
+
+### How to Use After Installing:
+1. Run `OpenScribe-Setup-1.0.0.exe` and complete the setup wizard.
+2. On launch, choose **"Continue Offline (100% Free Local BYOK)"** (or sign in to your OpenScribe server account if you have one).
+3. Go to **AI Providers (BYOK)** and paste your free API key from [Google AI Studio (Gemini)](https://aistudio.google.com/app/apikey), [Groq Cloud](https://console.groq.com/keys), [Sarvam AI](https://dashboard.sarvam.ai/), or [OpenAI](https://platform.openai.com/api-keys).
+4. Place your cursor in any app (VS Code, Chrome, WhatsApp, Word, Notepad), hold **`Right Ctrl`** to speak, and release to auto-type!
+
+---
+
 ## 🌟 Key Features
 
 - **100% Free & Open Source**: No cloud accounts, no subscriptions, zero tracking. All keys and dictation history remain 100% local on your PC.

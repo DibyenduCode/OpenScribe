@@ -79,6 +79,7 @@ export interface AppStyleConfig {
 
 export interface AppConfig {
   auth_token?: string;
+  offline_byok?: boolean;
   user_profile?: UserProfile;
   active_provider: ProviderType;
   language: LanguageCode;

@@ -1,7 +1,7 @@
 #define MyAppName "OpenScribe"
 #define MyAppVersion "1.0.0"
 #define MyAppPublisher "OpenScribe Community"
-#define MyAppURL "https://github.com/openscribe/openscribe"
+#define MyAppURL "https://github.com/DibyenduCode/OpenScribe"
 #define MyAppExeName "OpenScribe.exe"
 
 [Setup]
